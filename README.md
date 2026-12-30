@@ -20,31 +20,6 @@
 │                                                              │
 ├──────────────────────────────────────────────────────────────┤
 │                                                              │
-│  $ tree ~/building --dirsfirst                               │
-│  ├── infinity    AI answers become living webpages           │
-│  ├── ygo-card    Yu-Gi-Oh! card rendering SDK                │
-│  ├── IdeaCo      run a company of AI employees               │
-│  ├── honeycomb   vertical-domain RAG knowledge base          │
-│  ├── muser       canvas UI, componentized                    │
-│  └── brush       drawing on canvas, framework-style          │
-│                                                              │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│  $ stars --chart --top 4                                     │
-│    ygo-card  ████████████████████████████████████████  71    │
-│    muser     ████                                       7    │
-│    IdeaCo    ████                                       7    │
-│    infinity  ▍                                          1    │
-│                                                              │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│  $ ls side-quests/                                           │
-│  aiform/     AI form-filling Chrome extension                │
-│  ocg-news/   Yu-Gi-Oh! OCG news · news.ocg.asia              │
-│  (+ canvas games & pixel creators)                           │
-│                                                              │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
 │  $ uptime                                                    │
 │  since 2018 · Shenzhen · still shipping                      │
 │  █                                                           │
