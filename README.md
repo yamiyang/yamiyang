@@ -13,7 +13,8 @@
 │                                                              │
 │                                                              │
 │  $ cat about.txt                                             │
-│  Full-stack AI Product Manager                   │
+│  Full-stack AI Product Manager                               │
+│  yami.yangm@gmail.com                                        │
 │                                                              │
 ├──────────────────────────────────────────────────────────────┤
 │                                                              │
